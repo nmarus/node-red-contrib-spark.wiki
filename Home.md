@@ -12,4 +12,4 @@ Welcome to the node-red-contrib-spark wiki!
   - The exact webhook url will be posted to the node-red console if you wish to test that it responds to POST request. 
   - If this URL is not accessible, or if you have changed the `httpNodeRoot` or `httpRoot` in your node-red settings, you will not receive any inbound hooks from the Spark API.
 
-_Note: This will be fixed in the next patch and will intelligently determine where the admin and user roots are if they have been changed from the default._
+_Note: This will be fixed in the next patch and will intelligently determine where the admin and user roots if they have been changed from the default._
